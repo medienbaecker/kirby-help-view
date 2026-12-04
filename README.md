@@ -13,7 +13,7 @@ composer require medienbaecker/kirby-help-view
 ```
 
 > [!TIP]
-> You can also download this repository and copy it to `site/plugins/kirby-help-view`.
+> You can also download this repository and copy it to `site/plugins/help-view`.
 
 Requires Kirby 6. For Kirby 5, use version 1.
 

@@ -2,7 +2,7 @@
   "name": "medienbaecker/kirby-help-view",
   "description": "Display help articles directly in the Kirby Panel",
   "type": "kirby-plugin",
-  "version": "6.0.0",
+  "version": "6.0.1",
   "license": "MIT",
   "authors": [
     {
@@ -14,5 +14,8 @@
     "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
     "getkirby/cms": "^6.0",
     "getkirby/composer-installer": "^1.2"
+  },
+  "extra": {
+    "installer-name": "help-view"
   }
 }
